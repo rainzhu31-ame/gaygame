@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" role="img" aria-label="角色 A 立繪">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b3a67"/>
+      <stop offset="1" stop-color="#f4a97c"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="420" fill="url(#bg)"/>
+  <!-- 運動服 -->
+  <path d="M40 420 C50 330 90 300 150 300 C210 300 250 330 260 420 Z" fill="#d9463b"/>
+  <path d="M130 300 L150 330 L170 300 Z" fill="#fff" opacity="0.85"/>
+  <!-- 脖子 -->
+  <rect x="128" y="262" width="44" height="46" fill="#e8b48f"/>
+  <!-- 臉 -->
+  <ellipse cx="150" cy="200" rx="60" ry="70" fill="#f1c4a0"/>
+  <!-- 短髮 -->
+  <path d="M88 185 C85 110 125 95 150 95 C185 95 215 115 212 185 C200 150 180 135 150 135 C120 135 100 150 88 185 Z" fill="#5a3a22"/>
+  <!-- 頭帶 -->
+  <rect x="88" y="150" width="124" height="10" rx="4" fill="#fff" opacity="0.9"/>
+  <!-- 眉毛 -->
+  <path d="M116 186 Q128 180 140 186" stroke="#5a3a22" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M160 186 Q172 180 184 186" stroke="#5a3a22" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- 眼睛 -->
+  <ellipse cx="128" cy="205" rx="6" ry="8" fill="#2b2b2b"/>
+  <ellipse cx="172" cy="205" rx="6" ry="8" fill="#2b2b2b"/>
+  <!-- 笑容 -->
+  <path d="M135 236 Q150 250 165 236" stroke="#8a4b3b" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

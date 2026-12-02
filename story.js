@@ -2,8 +2,8 @@
 //
 // 節點格式：
 //   bg       背景名稱（對應 backgrounds）
-//   speaker  說話者（可省略 = 旁白）
-//   text     內容
+//   speaker  說話者代號 zhou / shen（可省略 = 旁白）；名字由玩家在「角色命名」設定
+//   text     內容；可用 {zhou} {shen} 代入玩家設定的名字
 //   next     點擊文字框後前往的節點（沒有 choices 時使用）
 //   choices  [{ text, to, set? }] 選項；set 會寫入旗標
 //   end      true 表示此節點結束，會出現「回到標題」
@@ -26,12 +26,12 @@ window.STORY = {
       next: 'meet1',
     },
     meet1: {
-      bg: 'school_gate', speaker: '周哲',
+      bg: 'school_gate', speaker: 'zhou',
       text: '喂，你要站在那裡擋路到什麼時候？',
       next: 'meet2',
     },
     meet2: {
-      bg: 'school_gate', speaker: '周哲',
+      bg: 'school_gate', speaker: 'zhou',
       text: '……算了。幫我撿一下，好嗎？',
       choices: [
         { text: '蹲下來幫他撿書', to: 'help', set: { met_zhou: 1 } },
@@ -39,8 +39,8 @@ window.STORY = {
       ],
     },
     help: {
-      bg: 'school_gate', speaker: '周哲',
-      text: '謝了。我叫周哲，你是新轉來的吧？',
+      bg: 'school_gate', speaker: 'zhou',
+      text: '謝了。我叫{zhou}，你是新轉來的吧？',
       next: 'club_choice',
     },
     look: {
@@ -49,7 +49,7 @@ window.STORY = {
       next: 'look2',
     },
     look2: {
-      bg: 'school_gate', speaker: '周哲',
+      bg: 'school_gate', speaker: 'zhou',
       text: '你在看什麼？',
       next: 'club_choice',
     },
@@ -64,12 +64,12 @@ window.STORY = {
 
     // ── 路線 A：周哲 ─────────────────────────────────
     court1: {
-      bg: 'court', speaker: '周哲',
+      bg: 'court', speaker: 'zhou',
       text: '你是來看球的？還是來找我的？',
       next: 'court2',
     },
     court2: {
-      bg: 'court', speaker: '周哲',
+      bg: 'court', speaker: 'zhou',
       text: '開玩笑的。我缺一個能陪我練投籃的人，要來試試嗎？',
       choices: [
         { text: '好啊', to: 'court3' },
@@ -82,12 +82,12 @@ window.STORY = {
       next: 'court4',
     },
     court4: {
-      bg: 'court', speaker: '周哲',
+      bg: 'court', speaker: 'zhou',
       text: '你比我想像的厲害。下次還來嗎？',
       next: 'court5',
     },
     court5: {
-      bg: 'court', speaker: '周哲',
+      bg: 'court', speaker: 'zhou',
       text: '……其實我每天放學都會在這裡。如果你不來，我會有點無聊。',
       choices: [
         { text: '那我明天也來', to: 'ending_a' },
@@ -96,18 +96,18 @@ window.STORY = {
     },
     ending_a: {
       bg: 'night',
-      text: '【路線 A：周哲】之後的每一個傍晚，球場上都有你們的影子。\n\n（序章完）',
+      text: '【路線 A：{zhou}】之後的每一個傍晚，球場上都有你們的影子。\n\n（序章完）',
       end: true,
     },
 
     // ── 路線 B：沈墨 ─────────────────────────────────
     club1: {
-      bg: 'club_room', speaker: '沈墨',
+      bg: 'club_room', speaker: 'shen',
       text: '……門沒關。要進來就進來，別站在門口。',
       next: 'club2',
     },
     club2: {
-      bg: 'club_room', speaker: '沈墨',
+      bg: 'club_room', speaker: 'shen',
       text: '你是新生？攝影社缺一個負責暗房的人。',
       next: 'club3',
     },
@@ -120,17 +120,17 @@ window.STORY = {
       ],
     },
     club3b: {
-      bg: 'club_room', speaker: '沈墨',
+      bg: 'club_room', speaker: 'shen',
       text: '……放學後的走廊。還有等了很久的人。',
       next: 'club4',
     },
     club4: {
-      bg: 'club_room', speaker: '沈墨',
+      bg: 'club_room', speaker: 'shen',
       text: '……你明天也會來嗎？',
       next: 'club5',
     },
     club5: {
-      bg: 'club_room', speaker: '沈墨',
+      bg: 'club_room', speaker: 'shen',
       text: '如果你來，我可以把今天拍的照片給你看。',
       choices: [
         { text: '當然', to: 'ending_b' },
@@ -139,7 +139,7 @@ window.STORY = {
     },
     ending_b: {
       bg: 'night',
-      text: '【路線 B：沈墨】暗房裡的紅光，成了只屬於你們的秘密。\n\n（序章完）',
+      text: '【路線 B：{shen}】暗房裡的紅光，成了只屬於你們的秘密。\n\n（序章完）',
       end: true,
     },
   },

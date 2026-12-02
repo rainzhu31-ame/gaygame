@@ -142,7 +142,79 @@ button:hover, button:focus-visible { border-color: var(--accent); outline: none;
 
 #toast[hidden] { display: none; }
 
+/* 立繪 */
+#portrait {
+  position: absolute;
+  bottom: 200px;
+  left: 50%;
+  transform: translateX(-50%);
+  height: min(58vh, 440px);
+  max-width: 80vw;
+  object-fit: contain;
+  z-index: 1;
+  pointer-events: none;
+  filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.35));
+}
+
+#portrait[hidden] { display: none; }
+
+/* 角色命名 */
+#name-screen {
+  justify-content: flex-start;
+  padding: 24px 16px;
+  background: linear-gradient(180deg, #1b1f3b 0%, #5b3a6b 100%);
+  overflow-y: auto;
+}
+
+#name-screen h2 { margin: 0 0 0.4rem; font-size: 1.8rem; }
+
+.hint { margin: 0 0 1.2rem; opacity: 0.85; text-align: center; max-width: 560px; }
+
+.cast {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 1.2rem;
+}
+
+.cast figure { margin: 0; text-align: center; }
+
+.cast img {
+  width: 150px;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.cast figcaption { margin-top: 0.4rem; font-size: 0.9rem; }
+
+.name-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  width: min(360px, 100%);
+}
+
+.name-form label { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.95rem; }
+
+.name-form input {
+  font: inherit;
+  padding: 0.5rem 0.7rem;
+  color: var(--fg);
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.name-form input:focus { outline: none; border-color: var(--accent); }
+
+.row { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+
 @media (max-width: 600px) {
   #text { font-size: 1rem; }
   #textbox { min-height: 150px; }
+  #portrait { bottom: 180px; height: min(50vh, 360px); }
+  .cast img { width: 120px; height: 170px; }
 }

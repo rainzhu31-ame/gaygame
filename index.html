@@ -9,16 +9,47 @@
 <body>
   <!-- 標題畫面 -->
   <section id="title-screen" class="screen">
-    <h1 id="game-title"></h1>
+    <h1 id="game-title">星光之下</h1>
     <div class="menu">
       <button id="btn-new">開始遊戲</button>
       <button id="btn-continue">讀取存檔</button>
+      <button id="btn-names">角色命名</button>
     </div>
+  </section>
+
+  <!-- 角色命名 -->
+  <section id="name-screen" class="screen" hidden>
+    <h2>角色命名</h2>
+    <p class="hint">輸入名字後，劇情中的角色名會自動更新（最多 8 個字）。留空則使用預設名字。</p>
+    <div class="cast">
+      <figure>
+        <img src="img/zhou.svg" alt="角色 A 立繪">
+        <figcaption>角色 A（運動系）</figcaption>
+      </figure>
+      <figure>
+        <img src="img/shen.svg" alt="角色 B 立繪">
+        <figcaption>角色 B（安靜系）</figcaption>
+      </figure>
+    </div>
+    <form id="name-form" class="name-form">
+      <label>角色 A 的名字
+        <input id="name-zhou" maxlength="8" autocomplete="off">
+      </label>
+      <label>角色 B 的名字
+        <input id="name-shen" maxlength="8" autocomplete="off">
+      </label>
+      <div class="row">
+        <button type="submit">儲存</button>
+        <button type="button" id="btn-name-reset">恢復預設</button>
+        <button type="button" id="btn-name-back">返回</button>
+      </div>
+    </form>
   </section>
 
   <!-- 遊戲畫面 -->
   <section id="game-screen" class="screen" hidden>
     <div id="bg"></div>
+    <img id="portrait" alt="" hidden>
     <div class="sys">
       <button id="btn-save">存檔</button>
       <button id="btn-load">讀檔</button>
