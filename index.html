@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>星光之下</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 標題畫面 -->
+  <section id="title-screen" class="screen">
+    <h1 id="game-title"></h1>
+    <div class="menu">
+      <button id="btn-new">開始遊戲</button>
+      <button id="btn-continue">讀取存檔</button>
+    </div>
+  </section>
+
+  <!-- 遊戲畫面 -->
+  <section id="game-screen" class="screen" hidden>
+    <div id="bg"></div>
+    <div class="sys">
+      <button id="btn-save">存檔</button>
+      <button id="btn-load">讀檔</button>
+      <button id="btn-title">標題</button>
+    </div>
+    <div id="textbox">
+      <div id="speaker" class="speaker" hidden></div>
+      <p id="text"></p>
+      <div id="choices"></div>
+    </div>
+  </section>
+
+  <div id="toast" hidden></div>
+
+  <script src="story.js"></script>
+  <script src="engine.js"></script>
+</body>
+</html>
